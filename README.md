@@ -25,22 +25,22 @@ $ npm start
 
 ```
 http://localhost:3001/
-
 ```
 
-## project Routes:
+## Project Routes:
+```
 * /image-processing/resize?name={image-name}&width={image-width}&height={image-height}
-
 ```
 
 ## Other commands:
-
 * Type the following to create a build of the files:
+
 ```
 $ npm run build
 ```
 
 * Type the following to run the test cases:
+
 ```
 $ npm test
 ```
