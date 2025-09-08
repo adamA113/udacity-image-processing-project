@@ -28,6 +28,11 @@ http://localhost:3001/
 
 ```
 
+## project Routes:
+* /image-processing/resize?name={image-name}&width={image-width}&height={image-height}
+
+```
+
 ## Other commands:
 
 * Type the following to create a build of the files:
@@ -49,9 +54,6 @@ $ npm run format
 ```
 $ npm run lint
 ```
-
-## project Routes:
-* /image-processing/resize?name={image-name}&width={image-width}&height={image-height}
 
 License
 ---
